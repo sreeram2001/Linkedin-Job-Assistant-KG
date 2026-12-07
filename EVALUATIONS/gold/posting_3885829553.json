@@ -2,7 +2,7 @@
   "doc_id": "3885829553",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "claude-llm",
   "facts": {
     "required_skills": [],
     "required_degrees": [],
