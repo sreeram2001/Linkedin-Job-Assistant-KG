@@ -1,0 +1,2119 @@
+{
+ "note": "Scored on the 60 gold postings, extracted with Qwen3-235B on ASU Voyager into DATA/extracted/gold_postings.jsonl. Gold labels produced with LLM assistance.",
+ "results": {
+  "grounded": {
+   "documents": 60,
+   "missing_predictions": 0,
+   "fields": {
+    "required_skills": {
+     "tp": 55,
+     "fp": 353,
+     "fn": 148,
+     "precision": 0.13480392156862744,
+     "recall": 0.270935960591133,
+     "f1": 0.18003273322422259
+    },
+    "required_degrees": {
+     "tp": 31,
+     "fp": 17,
+     "fn": 10,
+     "precision": 0.6458333333333334,
+     "recall": 0.7560975609756098,
+     "f1": 0.6966292134831461
+    },
+    "experience_required": {
+     "tp": 36,
+     "fp": 13,
+     "fn": 3,
+     "precision": 0.7346938775510204,
+     "recall": 0.9230769230769231,
+     "f1": 0.8181818181818182
+    }
+   },
+   "macro_f1": 0.564947921629729,
+   "macro_f1_ci95": [
+    0.5062408131742197,
+    0.6198497411930247
+   ],
+   "per_doc": {
+    "3366698309": {
+     "required_skills": [
+      0,
+      2,
+      9
+     ],
+     "required_degrees": [
+      1,
+      2,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3884432723": {
+     "required_skills": [
+      2,
+      4,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3885812676": {
+     "required_skills": [
+      0,
+      5,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3885829553": {
+     "required_skills": [
+      0,
+      7,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3885835685": {
+     "required_skills": [
+      1,
+      2,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3886880750": {
+     "required_skills": [
+      0,
+      6,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3887019188": {
+     "required_skills": [
+      0,
+      7,
+      0
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3888030094": {
+     "required_skills": [
+      0,
+      5,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3889109139": {
+     "required_skills": [
+      0,
+      10,
+      1
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3889710795": {
+     "required_skills": [
+      0,
+      5,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895216335": {
+     "required_skills": [
+      1,
+      2,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895218214": {
+     "required_skills": [
+      1,
+      0,
+      0
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895571054": {
+     "required_skills": [
+      0,
+      5,
+      2
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895803665": {
+     "required_skills": [
+      0,
+      2,
+      0
+     ],
+     "required_degrees": [
+      1,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895826759": {
+     "required_skills": [
+      0,
+      15,
+      0
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3898159958": {
+     "required_skills": [
+      1,
+      12,
+      4
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3898168900": {
+     "required_skills": [
+      2,
+      8,
+      1
+     ],
+     "required_degrees": [
+      0,
+      1,
+      2
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3900987106": {
+     "required_skills": [
+      3,
+      13,
+      0
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901642290": {
+     "required_skills": [
+      4,
+      1,
+      2
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901693792": {
+     "required_skills": [
+      3,
+      4,
+      1
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901697569": {
+     "required_skills": [
+      0,
+      7,
+      5
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3901946176": {
+     "required_skills": [
+      0,
+      0,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3901947403": {
+     "required_skills": [
+      1,
+      5,
+      4
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3901949273": {
+     "required_skills": [
+      2,
+      26,
+      7
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901966459": {
+     "required_skills": [
+      2,
+      6,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901982631": {
+     "required_skills": [
+      0,
+      7,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3901985242": {
+     "required_skills": [
+      1,
+      16,
+      4
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902358941": {
+     "required_skills": [
+      7,
+      5,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3902359448": {
+     "required_skills": [
+      0,
+      1,
+      2
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902362038": {
+     "required_skills": [
+      0,
+      4,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3902745957": {
+     "required_skills": [
+      0,
+      14,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902754726": {
+     "required_skills": [
+      0,
+      16,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902818573": {
+     "required_skills": [
+      0,
+      3,
+      6
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902830293": {
+     "required_skills": [
+      0,
+      3,
+      4
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3903447454": {
+     "required_skills": [
+      0,
+      7,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3903478221": {
+     "required_skills": [
+      1,
+      9,
+      3
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3903811125": {
+     "required_skills": [
+      4,
+      4,
+      1
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3903850158": {
+     "required_skills": [
+      1,
+      0,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3903851047": {
+     "required_skills": [
+      0,
+      5,
+      8
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3904361964": {
+     "required_skills": [
+      3,
+      1,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3904384999": {
+     "required_skills": [
+      2,
+      15,
+      1
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3904415322": {
+     "required_skills": [
+      0,
+      7,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3904501326": {
+     "required_skills": [
+      0,
+      2,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3904717902": {
+     "required_skills": [
+      0,
+      3,
+      4
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3905292071": {
+     "required_skills": [
+      1,
+      0,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      1
+     ]
+    },
+    "3905304699": {
+     "required_skills": [
+      0,
+      2,
+      4
+     ],
+     "required_degrees": [
+      2,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      1
+     ]
+    },
+    "3905353278": {
+     "required_skills": [
+      0,
+      5,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905358994": {
+     "required_skills": [
+      0,
+      8,
+      1
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3905379072": {
+     "required_skills": [
+      1,
+      6,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905392719": {
+     "required_skills": [
+      0,
+      0,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3905603653": {
+     "required_skills": [
+      2,
+      0,
+      3
+     ],
+     "required_degrees": [
+      1,
+      1,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      1
+     ]
+    },
+    "3905669197": {
+     "required_skills": [
+      1,
+      6,
+      5
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905818819": {
+     "required_skills": [
+      5,
+      0,
+      0
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905852331": {
+     "required_skills": [
+      0,
+      10,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3905854619": {
+     "required_skills": [
+      1,
+      10,
+      6
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905856639": {
+     "required_skills": [
+      1,
+      6,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3906230882": {
+     "required_skills": [
+      0,
+      2,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3906236161": {
+     "required_skills": [
+      1,
+      3,
+      1
+     ],
+     "required_degrees": [
+      2,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3906253851": {
+     "required_skills": [
+      0,
+      3,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3906254610": {
+     "required_skills": [
+      0,
+      11,
+      4
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ungrounded": {
+   "documents": 60,
+   "missing_predictions": 0,
+   "fields": {
+    "required_skills": {
+     "tp": 55,
+     "fp": 372,
+     "fn": 148,
+     "precision": 0.1288056206088993,
+     "recall": 0.270935960591133,
+     "f1": 0.1746031746031746
+    },
+    "required_degrees": {
+     "tp": 31,
+     "fp": 17,
+     "fn": 10,
+     "precision": 0.6458333333333334,
+     "recall": 0.7560975609756098,
+     "f1": 0.6966292134831461
+    },
+    "experience_required": {
+     "tp": 36,
+     "fp": 13,
+     "fn": 3,
+     "precision": 0.7346938775510204,
+     "recall": 0.9230769230769231,
+     "f1": 0.8181818181818182
+    }
+   },
+   "macro_f1": 0.5631380687560463,
+   "macro_f1_ci95": [
+    0.5040014309370907,
+    0.6173639622026719
+   ],
+   "per_doc": {
+    "3366698309": {
+     "required_skills": [
+      0,
+      5,
+      9
+     ],
+     "required_degrees": [
+      1,
+      2,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3884432723": {
+     "required_skills": [
+      2,
+      4,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3885812676": {
+     "required_skills": [
+      0,
+      5,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3885829553": {
+     "required_skills": [
+      0,
+      7,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3885835685": {
+     "required_skills": [
+      1,
+      2,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3886880750": {
+     "required_skills": [
+      0,
+      8,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3887019188": {
+     "required_skills": [
+      0,
+      7,
+      0
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3888030094": {
+     "required_skills": [
+      0,
+      5,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3889109139": {
+     "required_skills": [
+      0,
+      11,
+      1
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3889710795": {
+     "required_skills": [
+      0,
+      5,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895216335": {
+     "required_skills": [
+      1,
+      2,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895218214": {
+     "required_skills": [
+      1,
+      0,
+      0
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895571054": {
+     "required_skills": [
+      0,
+      5,
+      2
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895803665": {
+     "required_skills": [
+      0,
+      2,
+      0
+     ],
+     "required_degrees": [
+      1,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3895826759": {
+     "required_skills": [
+      0,
+      16,
+      0
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3898159958": {
+     "required_skills": [
+      1,
+      12,
+      4
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3898168900": {
+     "required_skills": [
+      2,
+      8,
+      1
+     ],
+     "required_degrees": [
+      0,
+      1,
+      2
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3900987106": {
+     "required_skills": [
+      3,
+      13,
+      0
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901642290": {
+     "required_skills": [
+      4,
+      1,
+      2
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901693792": {
+     "required_skills": [
+      3,
+      4,
+      1
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901697569": {
+     "required_skills": [
+      0,
+      7,
+      5
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3901946176": {
+     "required_skills": [
+      0,
+      0,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3901947403": {
+     "required_skills": [
+      1,
+      5,
+      4
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3901949273": {
+     "required_skills": [
+      2,
+      26,
+      7
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901966459": {
+     "required_skills": [
+      2,
+      6,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3901982631": {
+     "required_skills": [
+      0,
+      7,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3901985242": {
+     "required_skills": [
+      1,
+      16,
+      4
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902358941": {
+     "required_skills": [
+      7,
+      5,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3902359448": {
+     "required_skills": [
+      0,
+      2,
+      2
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902362038": {
+     "required_skills": [
+      0,
+      5,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3902745957": {
+     "required_skills": [
+      0,
+      14,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902754726": {
+     "required_skills": [
+      0,
+      16,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902818573": {
+     "required_skills": [
+      0,
+      3,
+      6
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3902830293": {
+     "required_skills": [
+      0,
+      5,
+      4
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3903447454": {
+     "required_skills": [
+      0,
+      7,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3903478221": {
+     "required_skills": [
+      1,
+      9,
+      3
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3903811125": {
+     "required_skills": [
+      4,
+      4,
+      1
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3903850158": {
+     "required_skills": [
+      1,
+      0,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3903851047": {
+     "required_skills": [
+      0,
+      5,
+      8
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3904361964": {
+     "required_skills": [
+      3,
+      1,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3904384999": {
+     "required_skills": [
+      2,
+      15,
+      1
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3904415322": {
+     "required_skills": [
+      0,
+      7,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3904501326": {
+     "required_skills": [
+      0,
+      2,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3904717902": {
+     "required_skills": [
+      0,
+      4,
+      4
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3905292071": {
+     "required_skills": [
+      1,
+      0,
+      2
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      1
+     ]
+    },
+    "3905304699": {
+     "required_skills": [
+      0,
+      2,
+      4
+     ],
+     "required_degrees": [
+      2,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      1
+     ]
+    },
+    "3905353278": {
+     "required_skills": [
+      0,
+      8,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905358994": {
+     "required_skills": [
+      0,
+      9,
+      1
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3905379072": {
+     "required_skills": [
+      1,
+      6,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905392719": {
+     "required_skills": [
+      0,
+      0,
+      1
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3905603653": {
+     "required_skills": [
+      2,
+      0,
+      3
+     ],
+     "required_degrees": [
+      1,
+      1,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      1
+     ]
+    },
+    "3905669197": {
+     "required_skills": [
+      1,
+      6,
+      5
+     ],
+     "required_degrees": [
+      0,
+      1,
+      1
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905818819": {
+     "required_skills": [
+      5,
+      0,
+      0
+     ],
+     "required_degrees": [
+      0,
+      1,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905852331": {
+     "required_skills": [
+      0,
+      10,
+      0
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3905854619": {
+     "required_skills": [
+      1,
+      11,
+      6
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3905856639": {
+     "required_skills": [
+      1,
+      8,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    },
+    "3906230882": {
+     "required_skills": [
+      0,
+      2,
+      3
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      1,
+      0
+     ]
+    },
+    "3906236161": {
+     "required_skills": [
+      1,
+      3,
+      1
+     ],
+     "required_degrees": [
+      2,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3906253851": {
+     "required_skills": [
+      0,
+      3,
+      5
+     ],
+     "required_degrees": [
+      1,
+      0,
+      0
+     ],
+     "experience_required": [
+      1,
+      0,
+      0
+     ]
+    },
+    "3906254610": {
+     "required_skills": [
+      0,
+      11,
+      4
+     ],
+     "required_degrees": [
+      0,
+      0,
+      0
+     ],
+     "experience_required": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ }
+}
