@@ -17,7 +17,7 @@ A resume and job matching assistant that extracts facts from resumes and posting
 1. Preprocessing: 123,782 job postings and 1,368 resumes in 12 categories after cleaning. Emails, phone numbers and URLs are masked in resumes.
 2. Ontology (`ontology.json`): 7 node types and 8 relationships. Extracted relationships store the source span and its offsets.
 3. Grounded extraction (`extraction.py`): Qwen3-235B on ASU Voyager. A fact is kept only if its span is found in the text and it passes the type checks.
-4. Extraction evaluation (`evaluation.py`): a gold set of 60 resumes and 60 postings (not labeled yet), per-field precision, recall and F1, and a model comparison on a dev/test split.
+4. Extraction evaluation (`evaluation.py`): a gold set of 60 resumes and 60 postings (labeled, see Limitations), per-field precision, recall and F1, and a model comparison on a dev/test split.
 5. Skill linking (`skill_linking.py`): each skill mention is linked to a Lightcast Open Skills ID (alias table, fuzzy and embedding candidates, an LLM decision for unclear cases) or marked NIL. It also exports Neo4j CSV files.
 6. Retrieval (`retrieval.py`, `run_baselines.py`): BM25, dense retrieval (SBERT `all-MiniLM-L6-v2`), the previous team's ranker, and RRF (k = 60) over BM25 and dense. Run on all 123,782 postings for the 60 resumes in the gold split.
    - The previous team's ranker is reproduced exactly from their `phase2_pipeline.py` (https://github.com/Panav0075/Linkedin-AI-Assistant): 0.5 × TF-IDF + 0.5 × SBERT, job text = title + description, query = their keyword skill list (`prior_skills.json`, copied from their `phase1_pipeline.py`) + resume text. They ranked only the first 1,000 postings; we rank all of them.
@@ -31,14 +31,55 @@ A resume and job matching assistant that extracts facts from resumes and posting
 10. Chat assistant (`assistant.py`, `app.py`): a Gradio web UI over the modules above. Load a resume (sample, .txt/.pdf upload or pasted text), then ask for the top jobs, the skill evidence behind a match, missing skills, job details, or a side-by-side comparison, and switch the ranking method.
 
 ## Status
-
 | Step | Status |
 |---|---|
 | Retrieval run on the real data | done (`EVALUATIONS/runs/baselines.json`, with the input data hash) |
-| Grading sheets | ready in `EVALUATIONS/relevance/`, not graded yet |
-| Documents to extract for G and P | 30 resumes and 300 postings done; the remaining 1,036 postings are in `EVALUATIONS/runs/extraction_priority.json`, in order |
-| Linked extraction records for G and P | not produced yet (expected in `DATA/linked/`) |
-| Tuning, ablation, test results | waiting on grades and linked records |
+| Grading sheets | graded, all six `EVALUATIONS/relevance/grades_<name>.csv` (1,488 rows) |
+| Gold extraction set | labeled, 60 resumes and 60 postings in `EVALUATIONS/gold/`; `gold_second/` is not labeled |
+| Extracted and linked records for G and P | 30 resumes and 1,336 postings in `DATA/extracted/` and `DATA/linked/`; 100% of the dev and test shortlist pairs have facts |
+| Tuning | done on dev (`EVALUATIONS/runs/tuned_scoring.json`, 324 settings) |
+| Dev and test ranking results | done (`EVALUATIONS/runs/ranking_dev.md`, `ranking_test.md`); test was run once |
+| Error analysis | done on dev (`EVALUATIONS/runs/error_analysis_dev.md`) |
+| Extraction evaluation | resumes only (`EVALUATIONS/extraction_eval_resumes.md`); the gold postings have no extraction output yet |
+| Pool extension | not run: `pooling.py --extend` needs `DATA/processed/postings_cleaned.csv`; 4 of the 300 full-pipeline top-10 pairs are unjudged |
+
+## Results
+### Ranking (test, 15 resumes, setting tuned on dev)
+| Method | P@10 | nDCG@10 |
+|---|---|---|
+| BM25 | 0.720 | 0.458 |
+| Dense (SBERT) | 0.920 | 0.778 |
+| Previous team's hybrid | 0.900 | 0.733 |
+| RRF | 0.853 | 0.688 |
+| Cross-encoder rerank | 0.920 | 0.806 |
+| Full score S | 0.913 | 0.801 |
+| Full score without graph (b2 = 0) | 0.913 | 0.801 |
+
+Tuning on dev chose b1 = 1, b2 = 0, b3 = 0.25 and a shortlist of 50, so the graph term is off in the tuned setting and ΔnDCG@10 = 0. The best dev nDCG@10 for each graph weight (`EVALUATIONS/runs/b2_sweep_dev.md`):
+
+| b2 | top 20 | top 30 | top 50 |
+|---|---|---|---|
+| 0 | 0.816 | 0.833 | 0.876 |
+| 0.25 | 0.816 | 0.830 | 0.821 |
+| 0.5 | 0.817 | 0.817 | 0.761 |
+| 1.0 | 0.797 | 0.775 | 0.673 |
+
+The graph score breaks even with a 20-job shortlist and lowers nDCG@10 as the shortlist grows. The cross-encoder carries the ranking. On dev, 257 of the 320 relevant jobs missing from the top 10 were ranking misses and 63 were retrieval misses.
+
+### Extraction (30 resumes with Qwen3-235B output)
+| Field | P | R | F1 |
+|---|---|---|---|
+| skills | 0.284 | 0.641 | 0.394 |
+| degrees | 0.667 | 0.816 | 0.734 |
+| experience | 0.905 | 0.911 | 0.908 |
+
+Skill precision is low because the extractor lists about twice as many skills as the gold set and skills are matched by exact normalized name. The span and type checks change little on these documents (skills F1 0.385 without them).
+
+### Limitations
+- The relevance grades and the gold extraction labels were assigned by an LLM (annotator `claude-llm`), not by the team. Most relevance grades were judged from the job title and the start of the description against the resume's field and level. Pairs shared between sheets got the same grade, so the agreement (mean weighted kappa 1.0) is not a real inter-annotator measure.
+- P@10 near 1 for most methods reflects lenient grading.
+- The extractor is also an LLM, so extraction F1 against LLM labels may be optimistic.
+- Posting extraction quality is not measured, since the 60 gold postings were never extracted (needs `ASU_VOYAGER_KEY`).
 
 ## Running the ranking steps
 
