@@ -2,9 +2,25 @@
   "doc_id": "3901982631",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "annotator-2",
   "facts": {
-    "required_skills": [],
+    "required_skills": [
+      {
+        "name": "English",
+        "importance": "required",
+        "source_span": "Fluency in both English and Spanish"
+      },
+      {
+        "name": "Spanish",
+        "importance": "required",
+        "source_span": "Fluency in both English and Spanish"
+      },
+      {
+        "name": "Negotiation",
+        "importance": "required",
+        "source_span": "Strong negotiation skills"
+      }
+    ],
     "required_degrees": [],
     "experience_required": null
   },
