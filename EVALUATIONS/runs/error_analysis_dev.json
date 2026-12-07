@@ -1,0 +1,3229 @@
+{
+ "split": "dev",
+ "setting": {
+  "betas": {
+   "b1": 1.0,
+   "b2": 0.0,
+   "b3": 0.25
+  },
+  "lambdas": {
+   "lam_sub": 0.5,
+   "lam_cat": 0.25
+  },
+  "w_required": 1.0,
+  "top": 50,
+  "nDCG@10": 0.8763177846500512
+ },
+ "summary": {
+  "by_kind": {
+   "missed relevant": 320
+  },
+  "graph_hurt_by_cause": {},
+  "missed_relevant_by_cause": {
+   "ranking": 257,
+   "retrieval": 63
+  }
+ },
+ "cases": [
+  {
+   "resume": "13328680",
+   "job": "3904365421",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 33,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3884896651",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 38,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3884929286",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 18,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3899525202",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902349768",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 43,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3884444629",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 24,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902354417",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902371357",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 35,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3905341105",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 50,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3901960681",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902840735",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 30,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3891255642",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "13328680",
+   "job": "3889416410",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "13328680",
+   "job": "3904928899",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3888825690",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3905372904",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3888823376",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 27,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3901946524",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 14,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902344828",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 26,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902346859",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 31,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3891072541",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "13328680",
+   "job": "3905377271",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902354400",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 44,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3891076772",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902367662",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3905256332",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 36,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3906099041",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "13328680",
+   "job": "3902830791",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "13328680",
+   "job": "3904511357",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "51681660",
+   "job": "3904722893",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "51681660",
+   "job": "3891091648",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "51681660",
+   "job": "3901349910",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "51681660",
+   "job": "3894282688",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "51681660",
+   "job": "3905214462",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "51681660",
+   "job": "3903467185",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "51681660",
+   "job": "3894286217",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "51681660",
+   "job": "3904422490",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "29050809",
+   "job": "3904988743",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 48,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3885859444",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3905377123",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 27,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3901938661",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 33,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3894979614",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "29050809",
+   "job": "3894271267",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3901995721",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3884803147",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3894562535",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3901983584",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 22,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3901951194",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "29050809",
+   "job": "3887906634",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "29050809",
+   "job": "3901941531",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 34,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3885115045",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 26,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3884433257",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3903879634",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3904953959",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 29,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3906247358",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 14,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3902790003",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3902916919",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 37,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3904958338",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 30,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3905207996",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "29050809",
+   "job": "3895280035",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 35,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "29050809",
+   "job": "3905340387",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "29050809",
+   "job": "3901392460",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 32,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3905833656",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "86184722",
+   "job": "3884808478",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "86184722",
+   "job": "3905873700",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3887107156",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 14,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3906226836",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3887103382",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 24,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3901650285",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "86184722",
+   "job": "3905824247",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 19,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3901960784",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3894284830",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "86184722",
+   "job": "3894299506",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 44,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3902348924",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3902875974",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3901393821",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 47,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3901668999",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 30,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3887857987",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 31,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3899526643",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3905242006",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "86184722",
+   "job": "3891256442",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3904935974",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "86184722",
+   "job": "3906202115",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3902806579",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3901661179",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "86184722",
+   "job": "3904365451",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898167222",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898168038",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 26,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898178335",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898178340",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "42304307",
+   "job": "3888002437",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 47,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3900981609",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 27,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3885115007",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 28,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3901354990",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898179053",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "42304307",
+   "job": "3888973758",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 44,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3902754749",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 19,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898165366",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 24,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3889436502",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 49,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898169008",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 21,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3901667664",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 30,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3887899819",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3900943270",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "42304307",
+   "job": "3889435639",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 48,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3884429786",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 22,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898165238",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3898172830",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "42304307",
+   "job": "3902831418",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "42304307",
+   "job": "3889279966",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "42304307",
+   "job": "3884434209",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "11415967",
+   "job": "3905829282",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "11415967",
+   "job": "3901353910",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "11415967",
+   "job": "3901698745",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "11415967",
+   "job": "3904383858",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 24,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "11415967",
+   "job": "3904384636",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "11415967",
+   "job": "3885860175",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "11415967",
+   "job": "3902787129",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "11415967",
+   "job": "3902371389",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3902783910",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3884436647",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 37,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3901631125",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 30,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3894401091",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 29,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3895547174",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3905885478",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 14,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3903842158",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 31,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3905392551",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 18,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3903813021",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 24,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3904991519",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 17,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3905327736",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3901949193",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 26,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3901469933",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3903869822",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3895545204",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3902351744",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 38,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3902353765",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3902790093",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 28,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3884434686",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 36,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3904567708",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3894400134",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 22,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3902756336",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 27,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3901372781",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "30713796",
+   "job": "3904569468",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 21,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3901372215",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 31,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3904727072",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3904717669",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 18,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3899532269",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 22,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3888801850",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "16702198",
+   "job": "3875041552",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "16702198",
+   "job": "3902735893",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3902737513",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 24,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3902814021",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3901672281",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3905327234",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "16702198",
+   "job": "3904426393",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 32,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3895520299",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 44,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3902812476",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3905204757",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 28,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3901349069",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 17,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3894992038",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3901175613",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 14,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3904727071",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 21,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "16702198",
+   "job": "3903800663",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3901341765",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3904383638",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3887991953",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "25959103",
+   "job": "3901945098",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 41,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3903806888",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3902349760",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3902739664",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3905201407",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3901962235",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 48,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3905254732",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 29,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3905284704",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3885826873",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3905859137",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 34,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3904952403",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "25959103",
+   "job": "3905885070",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 49,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3905886139",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 36,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3901967175",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 39,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3902740422",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 26,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3901949285",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3885823916",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "25959103",
+   "job": "3902744018",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "25959103",
+   "job": "3894546216",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 47,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3886897291",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 50,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884820702",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3902344439",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3900981838",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 18,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3905828821",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3902738664",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 43,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884861123",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3904430633",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3902341738",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884857552",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3904429720",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 48,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3898168765",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 17,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3885833298",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 39,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3890899968",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884857422",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884855645",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3904960915",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 47,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3902343476",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 41,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884860248",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884861093",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884440238",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3904359985",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "17095812",
+   "job": "3884817707",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3905868994",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "17095812",
+   "job": "3905333478",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3894260885",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3904584467",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3900958891",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3903879634",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 38,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3901392460",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3906259800",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3901340849",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3894562535",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 43,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3887870852",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 28,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3889744181",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 33,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3899509417",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 31,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3884434421",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3887905793",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 26,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3902930908",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 17,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3885108059",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 32,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3905207996",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3899523380",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3899521424",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 35,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3894601004",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3894980651",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3904503431",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3898165987",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 27,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "27914096",
+   "job": "3900076890",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3884935447",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "27914096",
+   "job": "3905302985",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 41,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3901393098",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3895490955",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 37,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3901989567",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 38,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3898167036",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 49,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3904358881",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3905334122",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 32,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3891080309",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 48,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3902833833",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3900071624",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3905331963",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 21,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3902832643",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3905243287",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 39,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3888936542",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "10985403",
+   "job": "3905231370",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3901392966",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 50,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3901357185",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 36,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3884814773",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 22,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3901936927",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 19,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "10985403",
+   "job": "3894254894",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 14,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3904391385",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 48,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3884437433",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 37,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3884929286",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 30,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3884433264",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 22,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3901960681",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 21,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3884819675",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 44,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3901390852",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 19,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3889770752",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3905821192",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 20,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3901661644",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "28679359",
+   "job": "3906225502",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 41,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3905372904",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 39,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3905377271",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3902840735",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 14,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3900960597",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 18,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3887713709",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 43,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3894913863",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "28679359",
+   "job": "3895532863",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 33,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3905249090",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 29,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3906074302",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 38,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3889749822",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3886877053",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 17,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3905216404",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28679359",
+   "job": "3887997132",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3905218400",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3887483831",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 44,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3905241545",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 32,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3693083161",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 13,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3895201186",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 15,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3903863453",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 28,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3904071232",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "28663949",
+   "job": "3887879690",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3904987266",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 21,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3904725434",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 12,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3886442799",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 36,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3891248759",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3903494319",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 38,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3901680178",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 18,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3903479151",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "28663949",
+   "job": "3899529274",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3900970381",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 19,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3903490777",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "14470533",
+   "job": "3906256333",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 22,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901951194",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 16,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3888028751",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 27,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901392460",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 40,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901949376",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 28,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3902740669",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 49,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3902881366",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "14470533",
+   "job": "3891077296",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 29,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3903448903",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "14470533",
+   "job": "3905211044",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 25,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901995721",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 32,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3885859444",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 34,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3904965823",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 33,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3898164454",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 45,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3836602983",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 50,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3903833114",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 11,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901378486",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 21,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901654418",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 18,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3905302985",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 42,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901944084",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 23,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3884800381",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  },
+  {
+   "resume": "14470533",
+   "job": "3903826924",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 46,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3901607136",
+   "grade": 1,
+   "move": "missed",
+   "rank_with": 30,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3884433257",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": 43,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "ranking"
+  },
+  {
+   "resume": "14470533",
+   "job": "3888820654",
+   "grade": 2,
+   "move": "missed",
+   "rank_with": null,
+   "rank_without": null,
+   "kind": "missed relevant",
+   "cause": "retrieval"
+  }
+ ]
+}

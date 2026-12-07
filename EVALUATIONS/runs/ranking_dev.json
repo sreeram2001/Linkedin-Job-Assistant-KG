@@ -1,0 +1,70 @@
+{
+ "split": "dev",
+ "setting": {
+  "betas": {
+   "b1": 1.0,
+   "b2": 0.0,
+   "b3": 0.25
+  },
+  "lambdas": {
+   "lam_sub": 0.5,
+   "lam_cat": 0.25
+  },
+  "w_required": 1.0,
+  "top": 50,
+  "nDCG@10": 0.8763177846500512
+ },
+ "results": {
+  "bm25": {
+   "n": 15,
+   "P@10": 0.84,
+   "nDCG@10": 0.558636931015036
+  },
+  "dense": {
+   "n": 15,
+   "P@10": 0.9600000000000001,
+   "nDCG@10": 0.8459167651390351
+  },
+  "hybrid": {
+   "n": 15,
+   "P@10": 0.9533333333333334,
+   "nDCG@10": 0.7171561532859957
+  },
+  "rrf": {
+   "n": 15,
+   "P@10": 0.9266666666666666,
+   "nDCG@10": 0.7193622573153128
+  },
+  "rerank": {
+   "n": 15,
+   "P@10": 0.9866666666666667,
+   "nDCG@10": 0.8711729615574216
+  },
+  "full": {
+   "n": 15,
+   "P@10": 0.98,
+   "nDCG@10": 0.8763177846500512
+  },
+  "full_no_graph": {
+   "n": 15,
+   "P@10": 0.98,
+   "nDCG@10": 0.8763177846500512
+  },
+  "delta_graph": {
+   "nDCG@10": 0.0
+  }
+ },
+ "agreement_mean_kappa": 1.0,
+ "config": {
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "k": 100,
+  "seed": 573,
+  "rrf_k": 60,
+  "n_postings": 123782,
+  "n_resumes": 60,
+  "hybrid": "previous team (phase2_pipeline.py)",
+  "data_hash": "b19d18dd6e47",
+  "rerank_top": 50,
+  "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+ }
+}
