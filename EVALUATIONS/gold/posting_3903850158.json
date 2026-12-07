@@ -2,9 +2,20 @@
   "doc_id": "3903850158",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "claude-llm",
   "facts": {
-    "required_skills": [],
+    "required_skills": [
+      {
+        "name": "CPA license",
+        "importance": "required",
+        "source_span": "CPA License"
+      },
+      {
+        "name": "audit procedures",
+        "importance": "required",
+        "source_span": "detailed audit procedures"
+      }
+    ],
     "required_degrees": [],
     "experience_required": null
   },

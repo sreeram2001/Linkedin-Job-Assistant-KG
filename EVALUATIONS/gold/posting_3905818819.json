@@ -2,11 +2,41 @@
   "doc_id": "3905818819",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "claude-llm",
   "facts": {
-    "required_skills": [],
+    "required_skills": [
+      {
+        "name": "Active Directory management",
+        "importance": "required",
+        "source_span": "Active Directory management"
+      },
+      {
+        "name": "Hyper-V administration",
+        "importance": "required",
+        "source_span": "Hyper-V administration"
+      },
+      {
+        "name": "Networking/Routing/VLANs",
+        "importance": "required",
+        "source_span": "Networking/Routing/VLANs"
+      },
+      {
+        "name": "Microsoft 365 Administration",
+        "importance": "required",
+        "source_span": "Microsoft 365 Administration"
+      },
+      {
+        "name": "VoIP",
+        "importance": "required",
+        "source_span": "VoIP."
+      }
+    ],
     "required_degrees": [],
-    "experience_required": null
+    "experience_required": {
+      "min_years": 1,
+      "importance": "required",
+      "source_span": "1-2 years experience"
+    }
   },
   "text": "Triotech Corporation is looking for an experienced, self-motivated IT Support Specialist to assist a wide range of customers.\nResponsibilitiesPosition is responsible for duties that range from desktop support to Microsoft server installation/administration to VoIP installation/administration.Position will require traveling locally to client locations as well as remote support.\nQualificationsCandidates should have 1-2 years experience with Active Directory management, Hyper-V administration, Networking/Routing/VLANs, Microsoft 365 Administration and VoIP. A college degree in IT Administration preferred but not required."
 }

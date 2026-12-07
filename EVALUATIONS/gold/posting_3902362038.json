@@ -2,9 +2,15 @@
   "doc_id": "3902362038",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "claude-llm",
   "facts": {
-    "required_skills": [],
+    "required_skills": [
+      {
+        "name": "California license",
+        "importance": "required",
+        "source_span": "Current California license"
+      }
+    ],
     "required_degrees": [],
     "experience_required": null
   },

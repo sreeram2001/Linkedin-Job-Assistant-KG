@@ -2,9 +2,50 @@
   "doc_id": "3902358941",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "claude-llm",
   "facts": {
-    "required_skills": [],
+    "required_skills": [
+      {
+        "name": "COBOL",
+        "importance": "required",
+        "source_span": "COBOL"
+      },
+      {
+        "name": "JCL",
+        "importance": "required",
+        "source_span": "JCL"
+      },
+      {
+        "name": "VSAM",
+        "importance": "required",
+        "source_span": "VSAM"
+      },
+      {
+        "name": "DB2",
+        "importance": "required",
+        "source_span": "DB2"
+      },
+      {
+        "name": "IMS",
+        "importance": "required",
+        "source_span": "IMS"
+      },
+      {
+        "name": "IBM Utilities",
+        "importance": "required",
+        "source_span": "IBM Utilities"
+      },
+      {
+        "name": "ENDEVOR",
+        "importance": "required",
+        "source_span": "ENDEVOR"
+      },
+      {
+        "name": "Agile",
+        "importance": "required",
+        "source_span": "Experience with Agile methodology is a must"
+      }
+    ],
     "required_degrees": [],
     "experience_required": null
   },

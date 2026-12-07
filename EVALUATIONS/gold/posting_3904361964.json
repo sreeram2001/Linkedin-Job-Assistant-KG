@@ -2,11 +2,48 @@
   "doc_id": "3904361964",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "claude-llm",
   "facts": {
-    "required_skills": [],
-    "required_degrees": [],
-    "experience_required": null
+    "required_skills": [
+      {
+        "name": "general ledger",
+        "importance": "required",
+        "source_span": "General ledger"
+      },
+      {
+        "name": "fixed assets",
+        "importance": "required",
+        "source_span": "fixed assets"
+      },
+      {
+        "name": "cost accounting",
+        "importance": "preferred",
+        "source_span": "cost accounting highly preferred including job costing, project costing, labor costing, materials costing"
+      },
+      {
+        "name": "supervisory or management experience",
+        "importance": "preferred",
+        "source_span": "Previous supervisory or management experience preferred"
+      },
+      {
+        "name": "manufacturing experience",
+        "importance": "required",
+        "source_span": "Manufacturing experience required"
+      }
+    ],
+    "required_degrees": [
+      {
+        "level": "bachelors",
+        "field": "Accounting",
+        "importance": "required",
+        "source_span": "Bachelor Degree required - preferably in Accounting"
+      }
+    ],
+    "experience_required": {
+      "min_years": 5,
+      "importance": "preferred",
+      "source_span": "5+ Years of cost accounting highly preferred"
+    }
   },
   "text": "A growing company in Oklahoma City is hiring for the position of Cost Accounting Manager. This position will play an integral role within the company including heading up an accounting department and strategic decision making. This position is a great opportunity to join a great corporate culture and obtain excellent benefits.\n\nRequirements Of Cost Accounting Manager\n\nGeneral ledger and fixed assets5+ Years of cost accounting highly preferred including job costing, project costing, labor costing, materials costingPrevious supervisory or management experience preferredBachelor Degree required - preferably in AccountingManufacturing experience required\n\nCompensation Of Cost Accounting Manager\n\nBase salary $100,000 - $130,000 dependent on education and experience. To apply, please visit www.fuse3solutions.com.\n\n#ind123\n\n#accfin\n\n"
 }

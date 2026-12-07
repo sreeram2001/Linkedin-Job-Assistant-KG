@@ -2,9 +2,30 @@
   "doc_id": "3904717902",
   "kind": "posting",
   "category": null,
-  "annotator": "",
+  "annotator": "claude-llm",
   "facts": {
-    "required_skills": [],
+    "required_skills": [
+      {
+        "name": "basic math",
+        "importance": "required",
+        "source_span": "Basic Math skills with knowledge of currency"
+      },
+      {
+        "name": "cash handling",
+        "importance": "preferred",
+        "source_span": "Previous money handling/cashiering preferred"
+      },
+      {
+        "name": "calculators, computers, and money counters",
+        "importance": "required",
+        "source_span": "operate calculators, computers, and money counters"
+      },
+      {
+        "name": "gaming licenses/certifications",
+        "importance": "required",
+        "source_span": "obtain/maintain any necessary certifications and/or licenses as required by local gaming regulations"
+      }
+    ],
     "required_degrees": [],
     "experience_required": null
   },
