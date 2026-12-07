@@ -1,71 +1,27 @@
-# LinkedIn Assistant
+# CODE
 
-CSE 573 Semantic Web Mining, Group 5, Fall 2026
+Source for the LinkedIn Assistant (CSE 573, Group 5). The project overview, status, results, run order and data notes are in the [top-level README](../README.md).
 
-A resume and job matching assistant that extracts facts from resumes and postings into a skill knowledge graph, ranks jobs by fit, and explains each match with evidence and skill gaps.
+| File | Purpose |
+|---|---|
+| `SWM_Project_Linkedin_Assistant.ipynb` | Main notebook: cleaning, extraction, linking |
+| `SWM_Final_Project_(Neo4j).ipynb` | Neo4j schema, ingestion and graph checks |
+| `prepare_data.py` | Cleaning and PII masking, same rules as the notebook |
+| `ontology.json` | Node and relationship types |
+| `extraction.py` | Grounded extraction with Qwen3-235B on ASU Voyager |
+| `evaluation.py` | Extraction gold set, scoring, annotator agreement, model comparison |
+| `skill_linking.py`, `skill_aliases.json`, `linking_evaluation.py` | Skill linking to the skill taxonomy and its evaluation |
+| `link_extracted.py` | Extraction output to the linked records that G and P read |
+| `retrieval.py`, `run_baselines.py`, `prior_skills.json` | BM25, dense, the previous team's hybrid, RRF, metrics |
+| `rerank.py`, `graph_score.py` | Cross-encoder reranking and the score S = b1·CE + b2·G − b3·P |
+| `pooling.py` | Judgment pools, grading sheets, weighted kappa |
+| `tune_ranking.py` | Tuning on dev, dev/test evaluation, graph ablation |
+| `error_analysis.py` | Ranking errors sorted by pipeline stage |
+| `auto_eval.py` | Evaluation against automatic category-to-title labels |
+| `assistant.py`, `app.py` | Chat logic and Gradio web UI |
+| `sample_data/` | Small synthetic corpus for the offline demo |
+| `test_*.py` | Unit tests |
 
-## What's built
+Tests, from this folder: `python -m unittest discover -p "test_*.py"`
 
-1. Preprocessing: 123,782 job postings and 1,368 resumes in 12 categories after cleaning. Emails, phone numbers and URLs are masked in resumes.
-2. Ontology (`ontology.json`): 7 node types and 8 relationships. Extracted relationships store the source span and its offsets.
-3. Grounded extraction (`extraction.py`): Qwen3-235B on ASU Voyager. A fact is kept only if its span is found in the text and it passes the type checks.
-4. Extraction evaluation (`evaluation.py`): a gold set of 60 resumes and 60 postings (not labeled yet), per-field precision, recall and F1, and a model comparison on a dev/test split.
-5. Skill linking: alias table and fuzzy matching to LinkedIn's 35 skill categories.
-6. Retrieval baselines (`retrieval.py`, `rerank.py`, `run_baselines.py`): BM25, dense (SBERT), weighted TF-IDF + SBERT hybrid, Reciprocal Rank Fusion, and a cross-encoder reranker over the RRF top results.
-7. Chat assistant (`assistant.py`, `app.py`): a Gradio web UI over the modules above. Load a resume (sample, .txt/.pdf upload or pasted text), then ask for the top jobs, the skill evidence behind a match, missing skills, job details, or a side-by-side comparison, and switch the ranking method.
-
-## Layout
-
-```text
-SemanticWebMining_Project/
-├── CODE/
-│   ├── SWM_Project_Linkedin_Assistant.ipynb
-│   ├── ontology.json
-│   ├── extraction.py
-│   ├── evaluation.py
-│   ├── skill_linking.py
-│   ├── skill_aliases.json
-│   ├── linking_evaluation.py
-│   ├── retrieval.py
-│   ├── rerank.py
-│   ├── run_baselines.py
-│   ├── assistant.py            # chat logic over the modules above
-│   ├── app.py                  # Gradio web UI
-│   ├── requirements.txt
-│   ├── sample_data/            # small synthetic corpus for the offline demo
-│   └── test_*.py
-├── DATA/                       # downloaded at runtime, not committed
-└── EVALUATIONS/
-    ├── gold/                   # extraction gold set, one JSON per document
-    ├── gold_second/            # copies for a second annotator
-    ├── gold_split.json         # frozen dev/test split
-    ├── sample_extraction.json
-    └── skill_linking_demo.json
-```
-
-## Run the chat assistant
-
-From the repository root:
-
-```bash
-pip install -r CODE/requirements.txt
-python CODE/app.py --sample       # offline demo on CODE/sample_data, no keys needed
-python CODE/app.py                # real data
-```
-
-Then open http://127.0.0.1:7860. `--share` gives a public link (e.g. from Colab), and `--limit-postings N` ranks only the first N postings for a faster start.
-
-The real-data run reads:
-
-- `DATA/processed/postings_cleaned.csv` and `resumes_cleaned.csv` (notebook Step 1)
-- `DATA/lightcast/skills.json` (`skill_linking.download_and_cache`)
-- `DATA/extracted/postings.jsonl` and `resumes.jsonl` (notebook Step 3b), optional
-- `DATA/embeddings/postings.npz`, the same embedding cache as `run_baselines.py`, built on first run if missing
-
-Ranks and scores come from the team's rankers, with the resume text as the query. Skills come from the extraction records, linked to Lightcast with `skill_linking.Linker`. Each job skill is checked with `skill_linking.check_missing`, which searches the resume text before calling a skill missing. With `ASU_VOYAGER_KEY` set, a resume or posting with no extraction record is extracted on demand with `extraction.Extractor`. Uploaded resumes are never written to disk.
-
-Without `sentence-transformers` (or with `--no-models`) only BM25 is offered. Tests: `python -m unittest discover -s CODE`.
-
-## Data
-
-LinkedIn Job Postings 2023-24 (Kaggle, CC BY-SA 4.0) and the Resume Dataset (Kaggle, CC0).
+Chat assistant, from the repository root: `python CODE/app.py --sample` (offline, no keys) or `python CODE/app.py` (real data; see the top-level README for the files it reads).
