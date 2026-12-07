@@ -35,12 +35,13 @@ A resume and job matching assistant that extracts facts from resumes and posting
 |---|---|
 | Retrieval run on the real data | done (`EVALUATIONS/runs/baselines.json`, with the input data hash) |
 | Grading sheets | graded, all six `EVALUATIONS/relevance/grades_<name>.csv` (1,488 rows), plus a 68-pair blind human check |
-| Gold extraction set | labeled, 60 resumes and 60 postings in `EVALUATIONS/gold/`; `gold_second/` is not labeled |
+| Gold extraction set | labeled, 60 resumes and 60 postings in `EVALUATIONS/gold/`, and 20 of them a second time, blind, in `gold_second/` |
 | Extracted and linked records for G and P | 30 resumes and 1,336 postings in `DATA/extracted/` and `DATA/linked/`; 100% of the dev and test shortlist pairs have facts |
 | Tuning | done on dev (`EVALUATIONS/runs/tuned_scoring.json`, 324 settings) |
 | Dev and test ranking results | done (`EVALUATIONS/runs/ranking_dev.md`, `ranking_test.md`); test was run once |
 | Error analysis | done on dev (`EVALUATIONS/runs/error_analysis_dev.md`) |
-| Extraction evaluation | resumes only (`EVALUATIONS/extraction_eval_resumes.md`); the gold postings have no extraction output yet |
+| Extraction evaluation | done: 30 resumes (`EVALUATIONS/extraction_eval_resumes.md`) and 60 postings (`EVALUATIONS/extraction_eval_postings.md`) |
+| Annotator agreement for extraction | done on 20 double-labeled files (`EVALUATIONS/annotator_agreement.md`) |
 | Pool extension | not run: `pooling.py --extend` needs `DATA/processed/postings_cleaned.csv`; 4 of the 300 full-pipeline top-10 pairs are unjudged |
 
 ## Results
@@ -74,6 +75,27 @@ The graph score breaks even with a 20-job shortlist and lowers nDCG@10 as the sh
 | experience | 0.905 | 0.911 | 0.908 |
 
 Skill precision is low because the extractor lists about twice as many skills as the gold set and skills are matched by exact normalized name. The span and type checks change little on these documents (skills F1 0.385 without them).
+
+### Extraction (60 postings)
+| Field | P | R | F1 |
+|---|---|---|---|
+| required_skills | 0.135 | 0.271 | 0.180 |
+| required_degrees | 0.646 | 0.756 | 0.697 |
+| experience_required | 0.735 | 0.923 | 0.818 |
+
+Posting skills score lowest. Names are matched exactly, so a longer or differently worded skill name counts as a miss and a false positive at once.
+
+### Annotator agreement (extraction, 20 documents labeled twice)
+| Field | F1 |
+|---|---|
+| resume skills | 0.741 |
+| resume degrees | 0.944 |
+| resume experience | 1.000 |
+| posting required_skills | 0.522 |
+| posting required_degrees | 0.933 |
+| posting experience_required | 0.833 |
+
+Skills have the lowest agreement for both kinds, which bounds how high extractor skill F1 can be expected to go.
 
 ### Limitations
 - Relevance grades and gold extraction labels were produced with LLM assistance. A blind human check on 68 pairs from two shared resumes (`EVALUATIONS/relevance/human_check_sreeram*.csv`) gave weighted Cohen's kappa 0.53, 63% exact agreement and 85% agreement on relevant (grade 1 or 2) versus not relevant, the cut used for P@10.
