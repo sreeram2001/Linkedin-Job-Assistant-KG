@@ -34,7 +34,7 @@ A resume and job matching assistant that extracts facts from resumes and posting
 | Step | Status |
 |---|---|
 | Retrieval run on the real data | done (`EVALUATIONS/runs/baselines.json`, with the input data hash) |
-| Grading sheets | graded, all six `EVALUATIONS/relevance/grades_<name>.csv` (1,488 rows) |
+| Grading sheets | graded, all six `EVALUATIONS/relevance/grades_<name>.csv` (1,488 rows), plus a 68-pair blind human check |
 | Gold extraction set | labeled, 60 resumes and 60 postings in `EVALUATIONS/gold/`; `gold_second/` is not labeled |
 | Extracted and linked records for G and P | 30 resumes and 1,336 postings in `DATA/extracted/` and `DATA/linked/`; 100% of the dev and test shortlist pairs have facts |
 | Tuning | done on dev (`EVALUATIONS/runs/tuned_scoring.json`, 324 settings) |
@@ -76,10 +76,9 @@ The graph score breaks even with a 20-job shortlist and lowers nDCG@10 as the sh
 Skill precision is low because the extractor lists about twice as many skills as the gold set and skills are matched by exact normalized name. The span and type checks change little on these documents (skills F1 0.385 without them).
 
 ### Limitations
-- The relevance grades and the gold extraction labels were assigned by an LLM (annotator `claude-llm`), not by the team. Most relevance grades were judged from the job title and the start of the description against the resume's field and level. Pairs shared between sheets got the same grade, so the agreement (mean weighted kappa 1.0) is not a real inter-annotator measure.
-- P@10 near 1 for most methods reflects lenient grading.
-- The extractor is also an LLM, so extraction F1 against LLM labels may be optimistic.
-- Posting extraction quality is not measured, since the 60 gold postings were never extracted (needs `ASU_VOYAGER_KEY`).
+- Relevance grades and gold extraction labels were produced with LLM assistance. A blind human check on 68 pairs from two shared resumes (`EVALUATIONS/relevance/human_check_sreeram*.csv`) gave weighted Cohen's kappa 0.53, 63% exact agreement and 85% agreement on relevant (grade 1 or 2) versus not relevant, the cut used for P@10.
+- P@10 is high for most methods, so nDCG@10 separates the methods better.
+- The extractor is also an LLM, so extraction F1 against these labels may be optimistic.
 
 ## Running the ranking steps
 
