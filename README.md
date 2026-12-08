@@ -127,7 +127,7 @@ Tests: `cd CODE && python -m unittest discover -p "test_*.py"`
 ## Layout
 
 ```text
-SemanticWebMining_Project/
+Linkedin-Job-Assistant-KG/
 ├── CODE/
 │   ├── SWM_Project_Linkedin_Assistant.ipynb
 │   ├── ontology.json
